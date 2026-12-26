@@ -6,6 +6,24 @@ A native, lightweight GTK 4 / Libadwaita application for monitoring and controll
 
 This is an independent project, not an official Acer product or a replacement for Acer firmware.
 
+## Screenshots
+
+### Live hardware monitoring
+
+![Overview](docs/images/overview.png)
+
+### Performance and cooling
+
+![Performance](docs/images/performance.png)
+
+### Keyboard RGB customization
+
+![Keyboard RGB](docs/images/keyboard-rgb.png)
+
+### System information
+
+![System](docs/images/system.png)
+
 ## Features
 
 | Feature | v0.1 |
@@ -290,10 +308,18 @@ Planned, not implemented in v0.1:
 - Additional hardware models after validation; no blind firmware writes.
 - Automated tests for supported interfaces and packaging.
 
-## Credits and licensing
+## Credits
 
 - [Linux kernel platform profile interface](https://docs.kernel.org/userspace-api/sysfs-platform_profile.html) and the upstream Acer WMI driver.
 - [kbrgb](https://github.com/shwetankg07/kbrgb) for ENEK5130 RGB support, with credit to the related Predator Linux community work documented upstream.
 - [GTK](https://www.gtk.org/) and [Libadwaita](https://gnome.pages.gitlab.gnome.org/libadwaita/) for the native UI toolkit.
 
-The third-party utilities and drivers are separate projects with their own licenses. This repository does not redistribute them. No license has yet been selected for this application; the repository owner should add one before distributing it as open source. Acer and Predator are names associated with their respective owner; this is an independent community project.
+The third-party utilities and drivers are separate projects with their own licenses. This repository does not redistribute them.
+
+## License
+
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
+
+Third-party utilities and kernel drivers retain
+their respective licenses.
