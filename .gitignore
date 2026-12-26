@@ -1,0 +1,56 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor data and backups
+backups/
+*.bak
+*.swp
+*.log
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+
+# Local state, diagnostic files and release builds
+config/
+*.sqlite*
+*.db
+*.zip
+*.tar
+*.tar.gz
+*.dat
+*.dump
+*.rom
+*.fd
+*.cap
+dist/
+build/
+*.egg-info/
+diagnostics/
+logs/
+screenshots/
+__MACOSX/
+
+# Credentials and keys must never enter the repository
+.ssh/
+.gnupg/
+secrets/
+credentials/
+*.pem
+*.key
+*.priv
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+MOK.*

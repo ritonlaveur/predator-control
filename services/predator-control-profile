@@ -1,0 +1,18 @@
+#!/bin/sh
+# Root-owned, fixed-target helper. No arbitrary commands or paths accepted.
+set -eu
+[ "$#" -eq 1 ] || exit 2
+case "$1" in
+    low-power|quiet|balanced|balanced-performance|performance) ;;
+    *) echo "Invalid performance profile" >&2; exit 2 ;;
+esac
+[ "$(cat /sys/class/dmi/id/product_name)" = "Predator PHN16S-71" ] || {
+    echo "This helper is intended for the PHN16S-71" >&2; exit 1;
+}
+[ -w /sys/firmware/acpi/platform_profile ] || {
+    echo "Platform profile not available" >&2; exit 1;
+}
+if ! tr ' ' '\n' < /sys/firmware/acpi/platform_profile_choices | grep -Fxq -- "$1"; then
+    echo "Profile not supported by the current driver" >&2; exit 1
+fi
+printf '%s\n' "$1" > /sys/firmware/acpi/platform_profile
